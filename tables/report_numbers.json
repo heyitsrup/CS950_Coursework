@@ -1,0 +1,46 @@
+{
+  "season":"2025-26",
+  "downloaded":"2026-12-12",
+  "players_raw_rows":734,
+  "players_final":379,
+  "min_minutes":500,
+  "features_used":[
+    "3PA",
+    "2PA",
+    "FTA",
+    "ORB",
+    "DRB",
+    "AST",
+    "STL",
+    "BLK",
+    "TOV",
+    "PF",
+    "USG%",
+    "TS%"
+  ],
+  "features_dropped_for_correlation":[
+
+  ],
+  "log1p_features":[
+    "FTA",
+    "ORB",
+    "AST",
+    "BLK"
+  ],
+  "pca_components":6,
+  "pca_cumulative_variance":0.871,
+  "pc1_pc2_variance":[
+    0.297,
+    0.279
+  ],
+  "k_final":3,
+  "silhouette_final":0.245,
+  "ARI_vs_position":0.173,
+  "NMI_vs_position":0.233,
+  "ARI_vs_position_k5":0.173,
+  "NMI_vs_position_k5":0.249,
+  "ARI_pca_vs_full_space":0.983,
+  "dbscan_eps":2.288,
+  "dbscan_clusters":1,
+  "dbscan_noise":13
+}

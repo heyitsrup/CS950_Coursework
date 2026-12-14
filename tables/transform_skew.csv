@@ -1,0 +1,13 @@
+,skew_before,skew_after,log1p_applied
+3PA,-0.2,-0.2,False
+2PA,0.56,0.56,False
+FTA,1.24,-0.05,True
+ORB,1.66,0.59,True
+DRB,0.98,0.98,False
+AST,1.08,0.21,True
+STL,0.9,0.9,False
+BLK,1.78,0.85,True
+TOV,0.76,0.76,False
+PF,0.58,0.58,False
+USG%,0.64,0.64,False
+TS%,0.32,0.32,False

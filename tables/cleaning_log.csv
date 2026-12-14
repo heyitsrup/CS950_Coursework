@@ -1,0 +1,8 @@
+Step,Rows,Removed
+Raw per-100 table (player-team rows),734,0
+After merging with advanced table and removing duplicates,734,0
+One row per player (traded players: season-total row only),583,151
+Minimum 500 total minutes,379,204
+Dropped rows with missing feature values,379,0
+Dropped rows with impossible (negative) values,379,0
+Valid position label (validation only),379,0
